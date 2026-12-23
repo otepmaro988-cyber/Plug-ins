@@ -1,13 +1,11 @@
 https://github.com/cheaper-inference/OmniRoute.git
 https://github.com/clay-run/agent-plugins.git
- https://github.com/supabase/supabase.git
- https://github.com/zapier/marketplace.git
+https://github.com/supabase/supabase.git https://github.com/zapier/marketplace.git
 https://github.com/Tama-rgb3000/kloudboard-frontend.git
- https://github.com/Tama-rgb3000/kloudboard-backend.git
- https://github.com/elevenlabs/elevenlabs-mcp.git
- https://github.com/open-free-llm-api/awesome-freellm-apis.git
- https://github.com/Guru-Panda/leadhunt.git
- https://github.com/ferro-labs/ferrolabs-python-sdk.git
+https://github.com/Tama-rgb3000/kloudboard-backend.git https://github.com/elevenlabs/elevenlabs-mcp.git
+https://github.com/open-free-llm-api/awesome-freellm-apis.git
+https://github.com/Guru-Panda/leadhunt.git
+https://github.com/ferro-labs/ferrolabs-python-sdk.git
 https://github.com/headroomlabs-ai/headroom.git
- https://github.com/backnotprop/plannotator.git
+https://github.com/backnotprop/plannotator.git
 https://github.com/NVIDIA/SkillSpector.git
